@@ -62,16 +62,15 @@ $kanto_capitals = [
     "神奈川県" => "横浜市"
 ];
 
-foreach ($kanto_capitals as $capitals) {
-    echo $capitals .  PHP_EOL;
-}
-if ("埼玉県" === "埼玉県") {
-    echo '埼玉県の県庁所在地は、' . $kanto_capitals['埼玉県'] . 'です！';
-}
+foreach ($kanto_capitals as $prefecture => $capital) {
 
+if ($prefecture === "埼玉県" ) {
+    echo $prefecture . '県庁所在地は、' . $capital . 'です！';
+}
+}
 
 // Q9 連想配列-3
-$kanto_capitals = [
+$kanto_capitals = array(
     "茨城県" => "水戸市",
     "栃木県" => "宇都宮市",
     "群馬県" => "前橋市",
@@ -79,21 +78,18 @@ $kanto_capitals = [
     "千葉県" => "千葉市",
     "東京都" => "新宿区",
     "神奈川県" => "横浜市"
-];
+);
 
-$other_capitals = [
+$other_capitals = array(
     "愛知県" => "名古屋市",
     "大阪府" => "大阪市"
-];
+);
 
 $prefectures = array_merge($kanto_capitals, $other_capitals);
     
 foreach ($prefectures as $prefecture => $capital) {
-    
-if (
-    $prefecture === "愛知県" ||
-    $prefecture === "大阪府"
- ){
+   
+if (array_key_exists($prefecture,  $other_capitals)){
     echo $prefecture . "は関東地方ではありません";
  } else {
     echo $prefecture . "の県庁所在地は、" . $capital . "です";
@@ -120,7 +116,7 @@ function calcTaxInPrice ($price) {
 
 $taxlnprince = calcTaxInPrice($price);
 
-   echo  $price . "円の商品の税込価格は{$taxlnprince}円です";
+   echo $price . "円の商品の税込価格は" . $taxlnprince . "円です";
 
 // Q12 関数とif文
 function distinguishNum ($num) {
