@@ -48,7 +48,7 @@ $kanto_capitals = [
 ];
 
 foreach ($kanto_capitals as $capitals) {
-    echo $capitals .  PHP_EOL;
+    echo $capitals . "\n";
 }
 
 // Q8 連想配列-2
