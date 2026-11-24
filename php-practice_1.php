@@ -95,8 +95,9 @@ if (array_key_exists($prefecture,  $other_capitals)){
     echo $prefecture . "の県庁所在地は、" . $capital . "です";
  }
  
-  echo "<br>\n";
+  echo "\n";
 }
+
 
 
 // Q10 関数-1
