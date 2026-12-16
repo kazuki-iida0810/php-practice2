@@ -57,12 +57,12 @@ $personalInfos = [
 
 $i = 1;
 
-foreach($personalInfos as $personalInfo) {
+foreach($personalInfos as $personal => $Info) {
 
     echo $i . "番目の";
-    echo $personalInfo['name'] . "の";
-    echo "メールアドレスは" . $personalInfo['mail'] . "で、";
-    echo "電話番号は" . $personalInfo['tel'] . "です。\n";
+    echo $Info['name'] . "の";
+    echo "メールアドレスは" . $Info['mail'] . "で、";
+    echo "電話番号は" . $Info['tel'] . "です。\n";
 
     $i++;
 }
@@ -176,7 +176,8 @@ $birthday = new datetime('1992-04-25');
 
 $diff = $today->diff($birthday);
 
-echo $diff->days;
+echo "あの日から" . $diff->days . "日経過しました。";
+
 
 
 
