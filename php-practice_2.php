@@ -37,7 +37,7 @@ echo $personalInfos[1]["name"] . "の電話番号は" . $personalInfos[1]["tel"]
 
 // Q2-2
 $personalInfos = [
-    1=>[
+    [
         'name' => 'Aさん',
         'mail' => 'aaa@mail.com',
         'tel'  => '09011112222'
@@ -56,7 +56,7 @@ $personalInfos = [
 
 foreach($personalInfos as $personal => $Info) {
 
-    echo $personal . "番目の";
+    echo $personal +1 . "番目の";
     echo $Info['name'] . "の";
     echo "メールアドレスは" . $Info['mail'] . "で、";
     echo "電話番号は" . $Info['tel'] . "です。\n";
